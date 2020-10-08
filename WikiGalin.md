@@ -42,5 +42,26 @@ Fem el commit i posem el misstage que volem després de fer un canvi.
 
 ***
 ## Branch Management
-##### ```git branch```
 
+##### ```git branch```
+Mostre les branques que tenim i la que te un (*) és la que s'utilitza.
+![](https://user-images.githubusercontent.com/71660913/95473374-54ebba80-0984-11eb-902b-18232590b72e.png)
+
+##### ```git branch -v```
+Ens mostre totes les branques locals amb el ultim commit.
+![](https://user-images.githubusercontent.com/71660913/95473630-95e3cf00-0984-11eb-9f1f-520d2cdecf1c.png)
+
+##### ```git checkout -b new_branch```
+Canviem a la nova branca "new_branch"
+
+##### ```git branch --no-merged```
+Nomes ensenye les branques no no estan fusionades.
+![](https://user-images.githubusercontent.com/71660913/95475272-54ecba00-0986-11eb-8789-2745ba718b63.png)
+
+##### ```git branch -d new_branch```
+-d serveix per borrar una branca però si no esta fusionada del tot amb les altres ens mostrara un error.
+![](https://user-images.githubusercontent.com/71660913/95475680-c4fb4000-0986-11eb-9282-e8c0673f55f1.png)
+
+##### ```git branch -D new_branch```
+Per arreglar el error anterior tenim que posar la -D per a que s'esborri. És com si la obliguesiss a borrar-se.
+![](https://user-images.githubusercontent.com/71660913/95475882-faa02900-0986-11eb-82bb-55e7ba1b8133.png)
