@@ -121,3 +121,13 @@ Deslliga el HEAD de la branca master.
 Ens mostre els canvis que hi han hagut entre el HEAD i master sobre el fitxer que volem.
 
 ![](https://user-images.githubusercontent.com/71660913/95478646-16f19500-098a-11eb-8dcd-4e059311d5b2.png)
+
+##### ```Que pots fer quant el HEAD es deslliga?```
+* Executar el codi
+* Compilar el codi
+* Pots tornar enrere el temps i trobar algun bug que s'ha introduït.
+* Pots fer commit.
+   1. Aquestos commits no faran canvis al codi de la branca master
+   2. Però tampoc és guardaran com a master.
+
+
