@@ -130,4 +130,24 @@ Ens mostre els canvis que hi han hagut entre el HEAD i master sobre el fitxer qu
    1. Aquestos commits no faran canvis al codi de la branca master
    2. Però tampoc és guardaran com a master.
 
+##### ```Tornar un altre cop a la branca master```
+![](https://user-images.githubusercontent.com/71660913/95608153-01996b00-0a5d-11eb-9fc6-b7007cdb3b58.png)
+**Si no crees una nova branca, el status del HEAD que està deslligada desapareix.**
+
+##### ```git diff --cached index.md```
+Ens motra els canvis que s'han fet al fitxer.
+![](https://user-images.githubusercontent.com/71660913/95609364-db74ca80-0a5e-11eb-9979-af20015866be.png)
+
+##### ```git rever vs git reset```
+
+* git revert:
+   1. Pot revertir nomes un commit.
+   2. Crea un nou commit per els canvis.
+   3. No modifica el historial anterior.
+
+* git reset:
+   1. No crea un nou commit, solament esborra els antics.
+   2. Modifica el passat.
+   3. Es un problema si has compartit el que està borrat amb els altres.
+   **Es perillos el git reset, utilitzeu-lo amb precaució.**
 
